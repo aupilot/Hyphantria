@@ -31,7 +31,7 @@ Visit **[hyphantria.com](https://hyphantria.com)** for more information.
 
 100% routed. But how well? 
 
-Counting vias or measuting total track length is not really a good methid of PCB quality assessment. There are much more behind the quality. Check out out free open source PCB routing quality score tool:  **[Hyphantria CopperBench](https://hyphantria.com/copperbench)**.
+Counting vias or measuting total track length is not really a good method of PCB quality assessment. There are much more behind the quality measure. Check out out free open source PCB routing quality score tool:  **[Hyphantria CopperBench](https://hyphantria.com/copperbench)**.
 
 
 ## CLIProxyAPI
