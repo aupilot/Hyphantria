@@ -12,6 +12,7 @@ Hyphantria is a macOS-native PCB design application that helps you focus on the 
 - **Joint placement and routing optimisation** — optimise component placement and PCB routing together to acheive professional quality
 - **Built from scratch for Mac** — a streamlined, native workflow with design history and visual comparison of revisions.
 
+
 ## Download
 
 Get the latest macOS release from the **[Releases](../../releases/latest)** page. Download the `.dmg` file and follow the included installation steps.
@@ -20,9 +21,18 @@ Get the latest macOS release from the **[Releases](../../releases/latest)** page
 >
 > **Early release:** Hyphantria is under active developmnt. Features and workflows may evolve as the app develops.
 
+
 ## Learn more
 
 Visit **[hyphantria.com](https://hyphantria.com)** for more information.
+
+
+## PCB Quality assessment tool
+
+100% routed. But how well? 
+
+Counting vias ormeasuting total track length is not really a good methid of PCB quality assessment. There are much more behind the quality. Check out out free open source PCB routing quality score tool:  **[Hyphantria CopperBench](https://hyphantria.com/copperbench)**.
+
 
 ## CLIProxyAPI
 
